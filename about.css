@@ -1,0 +1,277 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: #0f172a;
+    color: white;
+
+
+}
+
+.head {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+    background: linear-gradient(139deg, #080f1e, #283962);
+    height: 200px;
+    text-align: center;
+    border-bottom: 2px solid rgba(226, 212, 243, 0.3);
+    ;
+
+}
+
+.head h1 {
+
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+}
+
+.head p {
+
+    font-size: 20px;
+
+
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    gap: 25px;
+
+}
+
+nav a {
+    text-decoration: none;
+    border: solid 2px rgba(226, 212, 243, 0.3);
+    font-size: 20px;
+    padding: 15px;
+    border-radius: 50px;
+    color: white;
+    transition: 0.3s ease;
+
+}
+
+nav a:hover {
+
+    background-color: rgba(226, 212, 243, 0.3);
+    transform: scale(1.09);
+}
+
+main {
+
+    color: #ffffff;
+}
+
+.mainc {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+
+}
+
+main section {
+
+    border: solid 2px #334155;
+    width: 80%;
+    max-width: 1300px;
+    height: 350px;
+
+    margin: 60px auto;
+    background-color: #1e293b;
+    border-radius: 30px;
+    transition: 0.3s ease;
+
+}
+
+.tab {
+
+    display: flex;
+    justify-content: center;
+}
+
+main section h2 {
+
+    font-size: 40px;
+    padding-left: 30px;
+    color: #60a5fa;
+    border-bottom: solid 2px rgba(226, 212, 243, 0.3);
+    width: 95%;
+    margin: 0px auto;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+main section p {
+
+    font-size: 25px;
+    padding: 0px 30px;
+
+}
+
+
+ul {
+    display: flex;
+    justify-content: flex-start;
+    list-style-type: none;
+    gap: 30px;
+    padding-top: 70px;
+    text-align: center;
+
+}
+
+li {
+    font-size: 25px;
+    border: solid rgba(226, 212, 243, 0.3);
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #283962;
+}
+
+#Projects {
+    height: 390px;
+
+
+}
+
+table {
+
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+    margin-top: 15px;
+
+}
+
+th {
+    background: #172554;
+    color: #93c5fd;
+    padding: 8px;
+    text-align: left;
+}
+
+td {
+    padding: 8px;
+    border-bottom: 1px solid #334155;
+    color: #cbd5e1;
+}
+
+a {
+
+    text-decoration: none;
+    color: white;
+}
+
+#boxs img {
+    width: 100px;
+    height: 100px;
+    margin: 0 10px;
+    object-fit: contain;
+    display: inline-flex;
+    justify-content: space-between;
+
+}
+
+.boxs {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    gap: 30px;
+}
+
+.boxs a {
+    text-decoration: none;
+    border: solid 2px rgba(226, 212, 243, 0.3);
+    font-size: 20px;
+    padding: 20px;
+    border-radius: 50px;
+    color: white;
+    transition: 0.3s ease;
+    margin-top: 40px;
+    transition: 0.4s ease;
+
+
+}
+
+.boxs a:hover {
+    border: 2px soild rgba(109, 14, 226, 0.3);
+    transform: scale(1.08);
+}
+
+footer {
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+
+}
+
+footer p {
+    font-size: 20px;
+}
+
+/* phone kE LANE  */
+
+main {
+    width: 100%;
+}
+
+main section {
+    height: auto;
+    padding-bottom: 20px;
+}
+
+#Projects {
+    height: auto;
+}
+
+.head {
+    height: auto;
+    min-height: 200px;
+}
+
+nav {
+    flex-wrap: wrap;
+}
+
+ul {
+    flex-wrap: wrap;
+}
+
+.boxs {
+    flex-wrap: wrap;
+}
+
+.tab {
+    display: table;
+}
+
+th,
+td {
+    overflow-wrap: anywhere;
+}
+
+main section:hover {
+
+    border-color: #0860ed;
+    transform: scale(1.02);
+    background-color: rgba(86, 179, 240, 0.3);
+
+
+
+
+}
