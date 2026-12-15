@@ -1,0 +1,53 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #263D55;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+    color: white;
+}
+
+.box {
+    border: 2px solid rgba(255, 255, 255, 0.33);
+    width: 100%;
+    max-width: 1200px;
+    background-color: rgba(255, 255, 255, 0.09);
+    border-radius: 30px;
+    padding: 20px 30px 30px;
+}
+
+.box h2 {
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 3px solid rgba(255, 255, 255, 0.09);
+    font-size: clamp(24px, 4vw, 40px);
+}
+
+.box p {
+    text-align: center;
+    font-size: clamp(16px, 3vw, 30px);
+}
+
+.box button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    font-size: clamp(18px, 3vw, 28px);
+    background-color: #2563EB;
+    border-radius: 16px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.box button:hover {
+    background-color: #1D4ED8;
+    transform: scale(1.03);
+}
