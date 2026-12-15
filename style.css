@@ -34,23 +34,27 @@ body {
     font-size: clamp(16px, 3vw, 30px);
 }
 
-.box button {
+.box a {
     display: block;
-    width: 100%;
+
+    
+    width:  100%;
     padding: 14px;
     font-size: clamp(18px, 3vw, 28px);
     background-color: #2563EB;
     border-radius: 16px;
     border: none;
     color: white;
+    text-align: center;
     cursor: pointer;
     transition: 0.3s ease;
 }
 
-.box button:hover {
+.box a:hover {
     background-color: #1D4ED8;
     transform: scale(1.03);
 }
+
 a{
 
         text-decoration: none;
