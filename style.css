@@ -51,3 +51,7 @@ body {
     background-color: #1D4ED8;
     transform: scale(1.03);
 }
+a{
+
+        text-decoration: none;
+}
